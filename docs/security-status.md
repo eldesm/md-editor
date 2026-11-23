@@ -1,6 +1,6 @@
 # Security status
 
-Laatst bijgewerkt: **2026-11-16 14:36 UTC** ([run](https://github.com/eldesm/md-editor/actions/runs/43887452378))
+Laatst bijgewerkt: **2026-11-23 17:13 UTC** ([run](https://github.com/eldesm/md-editor/actions/runs/45225232563))
 
 Automatisch gegenereerd door `scripts/security-report.mjs` via de [Security audit workflow](../.github/workflows/audit.yml). Niet handmatig wijzigen — een nieuwe run overschrijft het.
 
@@ -11,12 +11,12 @@ Bron: `npm audit --omit=dev --json`
 | Severity | Aantal |
 |---|---|
 | Critical | 0 |
-| High | 1 |
-| Moderate | 0 |
+| High | 0 |
+| Moderate | 1 |
 | Low | 0 |
 | Info | 0 |
 
-**Status: 1 blokkerende finding(s)** (high/critical) — CI faalt totdat dit opgelost is.
+**Status: schoon.** Geen blokkerende kwetsbaarheden.
 
 ## 2. Content-Security-Policy
 
