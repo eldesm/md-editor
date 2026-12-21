@@ -1,6 +1,6 @@
 # Security status
 
-Laatst bijgewerkt: **2026-12-15 00:19 UTC** ([run](https://github.com/eldesm/md-editor/actions/runs/49427950524))
+Laatst bijgewerkt: **2026-12-21 14:04 UTC** ([run](https://github.com/eldesm/md-editor/actions/runs/50817634749))
 
 Automatisch gegenereerd door `scripts/security-report.mjs` via de [Security audit workflow](../.github/workflows/audit.yml). Niet handmatig wijzigen — een nieuwe run overschrijft het.
 
